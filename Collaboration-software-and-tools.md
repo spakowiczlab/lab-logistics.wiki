@@ -1,8 +1,10 @@
 We commonly use:
 
 * RStudio & R
-** Download & install the latest versions
+..* Download & install the latest versions
+
 * Slack
+
 ** Web portal is fine but there’s an app
 * Todoist 
 ** Web portal is fine but there’s an app
