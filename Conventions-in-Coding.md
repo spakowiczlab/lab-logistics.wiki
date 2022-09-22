@@ -1,2 +1,2 @@
-1. File Paths
+1. [File Paths](https://github.com/spakowiczlab/lab-logistics/wiki/File-path-conventions-in-coding)
 2. [Setting up exploratory documents and objects](https://github.com/spakowiczlab/lab-logistics/wiki/%23-Setting-up-exploratory-documents-and-objects) 
